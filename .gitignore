@@ -1,0 +1,24 @@
+# Build output
+/dist/
+/build/
+/out/
+cmake-build*/
+.vs/
+.idea/
+*.obj
+*.o
+*.exe
+*.ilk
+*.pdb
+*.exp
+*.lib
+
+# Original upstream binary and its report
+/ssd-flash-id.exe
+/ssd-flash-id-report.txt
+
+# Tests are not published
+/tests/
+
+# Dev tool, not part of the published sources
+/scripts/
